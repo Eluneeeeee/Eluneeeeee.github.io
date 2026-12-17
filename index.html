@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汤雅晴 Yaqing Tang · Portfolio</title>
+<style>
+  :root{
+    --ink:#1b1a18; --ink-2:#4a4642; --ink-3:#8a847c;
+    --paper:#fbfaf8; --line:#e3ded6; --accent:#2b5c4f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 28px}
+
+  /* header */
+  header{padding:88px 0 56px}
+  .name{font-size:34px;font-weight:600;letter-spacing:.5px}
+  .name span{font-size:15px;font-weight:400;color:var(--ink-3);letter-spacing:.6px;margin-left:10px}
+  .degree{margin-top:10px;color:var(--ink-2);font-size:15px}
+  .pitch{margin-top:26px;font-size:19px;line-height:1.85;max-width:660px}
+  .pitch em{font-style:normal;border-bottom:1px solid var(--line)}
+  .links{margin-top:26px;display:flex;flex-wrap:wrap;gap:22px;font-size:14px;color:var(--ink-2)}
+  .links a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+  .links a:hover{color:var(--accent);border-color:var(--accent)}
+
+  /* section */
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--ink);padding-top:14px;margin:34px 0 34px}
+  .sec-head h2{font-size:13px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase}
+  .sec-head .cnt{font-size:12px;color:var(--ink-3);letter-spacing:.5px}
+
+  /* project */
+  .proj{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start;margin-bottom:64px}
+  .proj:nth-child(even) .shot{order:2}
+  .shot{border:1px solid var(--line);background:#fff;overflow:hidden}
+  .shot img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:center}
+  .shot.tall img{aspect-ratio:4/3}
+  .body h3{font-size:20px;font-weight:600;line-height:1.5}
+  .body .sub{font-size:13.5px;color:var(--ink-3);margin-top:6px;letter-spacing:.2px}
+  .body p{margin-top:14px;color:var(--ink-2);font-size:15px;line-height:1.8}
+  .body .role{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
+  .body .role b{color:var(--ink);font-weight:600}
+
+  footer{border-top:1px solid var(--ink);margin-top:20px;padding:30px 0 90px;font-size:13px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer a{color:var(--ink-3);text-decoration:none;border-bottom:1px solid var(--line)}
+
+  @media (max-width:720px){
+    header{padding:56px 0 34px}
+    .name{font-size:26px}
+    .pitch{font-size:17px}
+    .proj{grid-template-columns:1fr;gap:20px;margin-bottom:52px}
+    .proj:nth-child(even) .shot{order:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="name">汤雅晴<span>Yaqing Tang</span></div>
+    <div class="degree">悉尼大学 · 计算机科学硕士（人机交互方向）· 2027 届</div>
+    <p class="pitch">我做 AI 产品与交互设计。四个项目反复在解决同一个问题：<em>当系统判断不准的时候，产品该给出什么</em>。</p>
+    <div class="links">
+      <a href="mailto:elune1029@163.com">elune1029@163.com</a>
+      <a href="https://github.com/Eluneeeeee">github.com/Eluneeeeee</a>
+    </div>
+  </header>
+
+  <div class="sec-head"><h2>Selected Work</h2><span class="cnt">四个项目 · 2023–2026</span></div>
+
+  <article class="proj">
+    <div class="shot"><img src="assets/bluepulse.jpg" alt="BluePulse 蓝带蜂巢址监测装置"></div>
+    <div class="body">
+      <h3>BluePulse 蓝带蜂巢址监测装置</h3>
+      <div class="sub">COMP5047 普适计算 · 4 人组 · 2026.09–11</div>
+      <p>给澳洲独居蓝带蜂做一个不打扰的巢址监测盒：AI 识别来访物种，门口 RGB 灯用五种状态告知结果。我定义识别流程——<b>「可能是／不是／不确定」三类结果</b>，配调用限流与失败降级，模型失效时本地告警照常工作；并完成 18 件结构件的建模、打印、装配与整机测试。</p>
+      <div class="role"><b>我负责</b>：产品功能与交互逻辑 · 结构建模与打印 · 整机集成与演示 ｜ <b>组员</b>：电路与主程序</div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="shot tall"><img src="assets/air.png" alt="三县空气质量极坐标可视化"></div>
+    <div class="body">
+      <h3>城市空气质量可视分析</h3>
+      <div class="sub">COMP5048 可视化分析 · 个人报告 + 4 人组 · 2026.09–11</div>
+      <p>9,357 条加州三县空气质量记录——先做单图设计（极坐标把「一天一点」铺成环形日历），再参与一个带预测功能的可视化工具，负责它的评价与验收：区分历史与预测两种模式，用问题清单和复测把 16 项问题压到 2 项，剩下的写进局限说明。</p>
+      <div class="role"><b>我负责</b>：单图设计 · 评价协议与测试执行 · 数据章节与报告汇编</div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="shot"><img src="assets/pack.png" alt="Pack for Australia 首页"></div>
+    <div class="body">
+      <h3>Pack for Australia</h3>
+      <div class="sub">COMP5415 交互设计 · 已上线 · 2026.10</div>
+      <p>澳洲入境申报的规则又多又反直觉：带了东西申报了也可能被没收。做一个「打包 → 申报 → 逐项解释」的练习流程，让用户在真正入境前试错，把「已申报」和「申报了也不能带」拆成两种明确结果。</p>
+      <div class="role"><b>我负责</b>：流程与信息结构 · 原型与页面实现 ｜ <a href="https://eluneeeeee.github.io/Pack-for-Australia/" style="color:inherit">在线可玩 →</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="shot"><img src="assets/zoo.jpg" alt="《幻想动物园》交互场景"></div>
+    <div class="body">
+      <h3>幻想动物园 · 虚拟交互设计</h3>
+      <div class="sub">本科毕业设计 · 独立完成 · 2024</div>
+      <p>一个以「动物冷知识」驱动的可探索 3D 园区：走近展区触发物种信息卡，用收集与解锁串起游览动线。全流程自建，从世界观、场景建模到 UI 与交互脚本。</p>
+      <div class="role"><b>我负责</b>：概念与场景设计 · 3D 建模 · 交互与信息卡设计 · 演示影片</div>
+    </div>
+  </article>
+
+  <footer>
+    <span>本页只收录可公开的课程与个人项目</span>
+    <span><a href="mailto:elune1029@163.com">elune1029@163.com</a> · <a href="https://github.com/Eluneeeeee">GitHub</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
