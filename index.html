@@ -45,7 +45,7 @@
   .links a:hover{color:var(--accent);border-color:var(--accent)}
   .links .pdf{color:var(--accent);border-color:var(--accent)}
 
-  .sec-head{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--ink);padding-top:14px;margin:34px 0 16px}
+  .sec-head{border-top:1px solid var(--ink);padding-top:14px;margin:34px 0 16px}
   .sec-head h2{font-size:13px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase}
   .sec-head .cnt{font-size:12px;color:var(--ink-3);letter-spacing:.5px}
   .sec-note{font-size:14.5px;color:var(--ink-2);line-height:1.85;max-width:760px;margin-bottom:34px}
@@ -79,7 +79,7 @@
   .film .go{display:inline-block;margin-top:12px;font-size:13.5px;color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px}
 
   .about p{font-size:15.5px;color:var(--ink-2);line-height:1.9;margin-bottom:14px;max-width:720px}
-  .tools{font-size:13.5px;color:var(--ink-3);line-height:1.9;margin-top:6px}
+  .tools{font-size:13px;color:var(--ink-3);line-height:1.85;margin-top:22px;max-width:780px;letter-spacing:.2px}
   .tools b{color:var(--ink-2);font-weight:600}
 
   footer{border-top:1px solid var(--ink);margin-top:44px;padding:30px 0 90px;font-size:13px;color:var(--ink-3);
@@ -107,7 +107,7 @@
   <span class="who">汤雅晴 Yaqing Tang</span>
   <span class="lk">
     <a href="#work">Work</a>
-    <a href="#about">About</a>
+    <a href="#charanim">Others</a>
     <a href="assets/resume.pdf" target="_blank" rel="noopener">简历 PDF</a>
   </span>
 </div></nav>
@@ -126,9 +126,10 @@
       <a href="https://github.com/Eluneeeeee">github.com/Eluneeeeee</a>
       <a class="pdf" href="assets/resume.pdf" target="_blank" rel="noopener">简历 PDF ↓</a>
     </div>
+    <p class="tools"><b>工具</b>　Figma · Blender · 3ds Max · After Effects · Premiere · Cinema 4D · Unity · Photoshop · HTML / CSS / JS · Python · ESP32 / Arduino</p>
   </header>
 
-  <div class="sec-head" id="work"><h2>Selected Work</h2><span class="cnt">四个项目 · 2024–2026</span></div>
+  <div class="sec-head" id="work"><h2>Selected Work</h2></div>
   <p class="sec-note">三个是悉尼大学的课程项目，一个是本科毕业设计。判断对象分别是蜜蜂、空气、行李和玩家，判断错了都有代价，所以每个项目最后都落在同一件事上——把这个判断讲清楚。</p>
 
   <article class="proj" id="bluepulse">
@@ -151,7 +152,7 @@
           浏览器不支持内嵌播放，<a href="assets/bluepulse-demo.mp4">点此打开视频</a>。
         </video>
         <figcaption>
-          <div class="meta">项目影片 · 4 分 07 秒 · 英语旁白 · 2026.11 期末交付</div>
+          <div class="meta">4 分 07 秒 · 英语旁白</div>
           <b>这不是一条成果展示片，是一条设计决策的说明片。</b>
           片子从问题讲起：原本打算做一个 AI 控制的选择性入口，只放蜜蜂进去；评估后判定这条路有问题——误判会把昆虫困在里面，功能性成立不等于生态上负责。于是方案改成开放入口 + AI 观察 + 灯光反馈，把「要不要进去」的决定权交还给蜂。
           中段是一个可以自己跑一次的交互模拟器：设定模型报告的物种与置信度、调节环境光照，看门口灯怎么变、门怎么反应；后段是实物与测试录像。
@@ -206,7 +207,7 @@
     </div>
   </article>
 
-  <div class="sec-head"><h2>Other Work</h2><span class="cnt">动画与三维 · 2021–2022</span></div>
+  <div class="sec-head"><h2>Other Work</h2></div>
 
   <article class="proj ow" id="charanim">
     <div class="mini">
@@ -243,15 +244,6 @@
       <div class="note">Cinema 4D 建模 · 材质与布光 · 场景尺度 · 产品渲染出图</div>
     </div>
   </article>
-
-  <div class="sec-head" id="about"><h2>About</h2><span class="cnt">怎么做事</span></div>
-
-  <div class="about">
-    <p>开始画界面前，我一般先问清三件事：谁用、在什么场景用、弄错了会怎样。这三个不定下来，画出来的东西只是好看。上面四个项目里的"问题"那一段，基本都是这三件事里漏掉了一个。</p>
-    <p>然后是做一个能被人真的用一次的东西——网页、Figma 原型、焊在板子上的灯都算。最后列验收清单：编号、复现步骤、通过标准；没修好的写进局限，不装作它已经好了。</p>
-    <p>我看重的是把状态说清楚这件事：一个信号最好只承担一件事；多承担一件，读的人就容易读错。</p>
-    <p class="tools"><b>工具</b>　Figma · Blender · 3ds Max · After Effects · Premiere · Cinema 4D · Unity · Photoshop · HTML / CSS / JS · Python · ESP32 / Arduino</p>
-  </div>
 
   <footer>
     <span>汤雅晴 Yaqing Tang · 2027 届</span>
