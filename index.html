@@ -71,7 +71,7 @@
   .mini figcaption{padding:12px 14px;font-size:13.5px;color:var(--ink-2);line-height:1.7;border-top:1px solid var(--line)}
   .mini b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:3px}
 
-  .film{margin:0 0 20px;border:1px solid var(--line);background:#000}
+  .film{margin:20px 0 4px;border:1px solid var(--line);background:#000;max-width:780px}
   .film video{width:100%;display:block;aspect-ratio:16/9;background:#000}
   .film figcaption{padding:20px 22px;background:#fff;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2);line-height:1.8}
   .film figcaption b{color:var(--ink);font-weight:600}
@@ -107,7 +107,6 @@
   <span class="who">汤雅晴 Yaqing Tang</span>
   <span class="lk">
     <a href="#work">Work</a>
-    <a href="#film">Film</a>
     <a href="#about">About</a>
     <a href="assets/resume.pdf" target="_blank" rel="noopener">简历 PDF</a>
   </span>
@@ -143,7 +142,22 @@
         <p><span class="lb">问题</span>这盏灯要同时说两件事：AI 判成了什么，盒子自己是否正常。最初把两者压成一套颜色，结果"判断不出来"和"没看到蜜蜂"看起来一样——而这两种情况下，人该做的事正好相反。</p>
         <p><span class="lb">解决</span>拆成两条通道：颜色只负责判断结果，"判断不出来"单独占一个颜色；节奏只负责设备状态，传感器故障用慢闪而不是再占一个颜色。再定义五级状态的优先级与互斥规则，写成交接文档，避免后来接主程序时被覆盖。</p>
       </div>
+
       <div class="note">状态与反馈设计 · 信息架构 · 硬件原型（ESP32 / PlatformIO / PWM）· 3D 建模与打印装配 · 交接文档</div>
+      <figure class="film">
+        <video controls preload="metadata" playsinline
+               poster="assets/bluepulse-demo-poster.jpg">
+          <source src="assets/bluepulse-demo.mp4" type="video/mp4">
+          浏览器不支持内嵌播放，<a href="assets/bluepulse-demo.mp4">点此打开视频</a>。
+        </video>
+        <figcaption>
+          <div class="meta">项目影片 · 4 分 07 秒 · 英语旁白 · 2026.11 期末交付</div>
+          <b>这不是一条成果展示片，是一条设计决策的说明片。</b>
+          片子从问题讲起：原本打算做一个 AI 控制的选择性入口，只放蜜蜂进去；评估后判定这条路有问题——误判会把昆虫困在里面，功能性成立不等于生态上负责。于是方案改成开放入口 + AI 观察 + 灯光反馈，把「要不要进去」的决定权交还给蜂。
+          中段是一个可以自己跑一次的交互模拟器：设定模型报告的物种与置信度、调节环境光照，看门口灯怎么变、门怎么反应；后段是实物与测试录像。
+          <a class="go" href="assets/bluepulse-demo.mp4" target="_blank" rel="noopener">单独打开视频 →</a>
+        </figcaption>
+      </figure>
     </div>
   </article>
 
@@ -229,23 +243,6 @@
       <div class="note">Cinema 4D 建模 · 材质与布光 · 场景尺度 · 产品渲染出图</div>
     </div>
   </article>
-
-  <div class="sec-head" id="film"><h2>Project Film</h2><span class="cnt">04:07 · 英语旁白</span></div>
-
-  <figure class="film">
-    <video controls preload="metadata" playsinline
-           poster="assets/bluepulse-demo-poster.jpg">
-      <source src="assets/bluepulse-demo.mp4" type="video/mp4">
-      浏览器不支持内嵌播放，<a href="assets/bluepulse-demo.mp4">点此打开视频</a>。
-    </video>
-    <figcaption>
-      <div class="meta">BluePulse 项目影片 · COMP5047 期末交付 · 2026.11 · 4 分 07 秒</div>
-      <b>这不是一条成果展示片，是一条设计决策的说明片。</b>
-      片子从问题讲起：原本打算做一个 AI 控制的选择性入口，只放蜜蜂进去；评估后判定这条路有问题——误判会把昆虫困在里面，功能性成立不等于生态上负责。于是方案改成开放入口 + AI 观察 + 灯光反馈，把「要不要进去」的决定权交还给蜂。
-      中段是一个可以自己跑一次的交互模拟器：设定模型报告的物种与置信度、调节环境光照，看门口灯怎么变、门怎么反应；后段是实物与测试录像。
-      <a class="go" href="assets/bluepulse-demo.mp4" target="_blank" rel="noopener">单独打开视频 →</a>
-    </figcaption>
-  </figure>
 
   <div class="sec-head" id="about"><h2>About</h2><span class="cnt">怎么做事</span></div>
 
